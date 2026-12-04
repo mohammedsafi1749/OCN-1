@@ -1,6 +1,8 @@
-# Experimental-verification-of-various-Fiber-losses--Propagation-Loss-Bend-Loss
+# Ex NO: 1 Experimental-verification-of-various-Fiber-losses--Propagation-Loss-Bend-Loss
 # Propagation and Bending Losses in Plastic Fiber
 
+## NAME: MOHAMMED SAFI F
+## REG NO: 212224060156
 ## AIM
 To measure propagation loss & bending losses for two different wavelengths in plastic Fiber provided with the kit.
 
@@ -95,14 +97,15 @@ This \(a\) is for **950nm wavelength**.
 ## TABULATION
 
 ### Propagation Loss
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|----------------------|-----------------------|
-|              |                      |                       |
+<img width="1280" height="1266" alt="image" src="https://github.com/user-attachments/assets/e137f38d-54d8-4e67-bf66-501cbf8e7d9f" />
+
 
 ### Bending Loss
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|----------------------|-----------------------|
-|                  |                      |                       |
+<img width="1280" height="811" alt="image" src="https://github.com/user-attachments/assets/98756582-a466-42fa-b28e-db258710c1e8" />
+
+
+### OUTPUT GRAPH
+<img width="959" height="1280" alt="image" src="https://github.com/user-attachments/assets/af2499ee-a7ee-439d-8265-50740aa6a12a" />
 
 ---
 
