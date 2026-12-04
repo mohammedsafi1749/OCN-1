@@ -1,4 +1,4 @@
-# Ex NO: 1 Experimental-verification-of-various-Fiber-losses--Propagation-Loss-Bend-Loss
+# Ex No: 1 Experimental-verification-of-various-Fiber-losses--Propagation-Loss-Bend-Loss
 # Propagation and Bending Losses in Plastic Fiber
 
 ## NAME: MOHAMMED SAFI F
