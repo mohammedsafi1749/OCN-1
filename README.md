@@ -105,7 +105,6 @@ This \(a\) is for **950nm wavelength**.
 
 
 ### OUTPUT GRAPH
-<img width="959" height="1280" alt="image" src="https://github.com/user-attachments/assets/af2499ee-a7ee-439d-8265-50740aa6a12a" />
 
 ---
 
